@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #99b2e2, #7aa6d8);
+    min-height: 100vh;
+}
+#form{
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    width: 500px;
+    height: 600px;
+}
+ #myform{
+    height: 600px;
+    width: 500px;
+ }
